@@ -1,10 +1,16 @@
 # Q1
 
-You are training a classification model with logistic regression.
+*
+    - You are training a classification model with logistic regression.
+    - ロジスティック回帰を使って分類モデルを訓練しています。
 
-Which of the following statements are true?
+*
+    - Which of the following statements are true?
+    - 次のうちどれが正しいですか？
 
-Check all that apply.
+*
+    - Check all that apply.
+    - 当てはまるもの全てをご確認ください。
 
 # Q2
 
@@ -14,14 +20,17 @@ Suppose you ran logistic regression twice, ...
 
 # Q3
 
-Which of the following statements about regularization are true?
-
-Check all that apply.
+*
+    - Which of the following statements about regularization are true?
+    - 正則化についての次の記述のどれが正しいですか？
+*
+    - Check all that apply.
+    - 当てはまるもの全てをご確認ください。
 
 # Q4
 
-めっちゃ合ってるやつ
+めっちゃ合ってるやつ。
 
 # Q5
 
-全然あってないやつ
+全然あってないやつ。
