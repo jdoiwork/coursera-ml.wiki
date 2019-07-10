@@ -1,4 +1,5 @@
-# Q1
+# Review 2 Quiz
+## Q1
 
 *
     - You are training a classification model with logistic regression.
@@ -12,13 +13,13 @@
     - Check all that apply.
     - 当てはまるもの全てをチェックしてください。
 
-# Q2
+## Q2
 
 Suppose you ran logistic regression twice, ...
 
 小さい方。
 
-# Q3
+## Q3
 
 *
     - Which of the following statements about regularization are true?
@@ -27,10 +28,10 @@ Suppose you ran logistic regression twice, ...
     - Check all that apply.
     - 当てはまるもの全てをチェックしてください。
 
-# Q4
+## Q4
 
 めっちゃ合ってるやつ。
 
-# Q5
+## Q5
 
 全然あってないやつ。
