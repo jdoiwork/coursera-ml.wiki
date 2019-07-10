@@ -10,7 +10,7 @@
 
 *
     - Check all that apply.
-    - 当てはまるもの全てをご確認ください。
+    - 当てはまるもの全てをチェックしてください。
 
 # Q2
 
@@ -25,7 +25,7 @@ Suppose you ran logistic regression twice, ...
     - 正則化についての次の記述のどれが正しいですか？
 *
     - Check all that apply.
-    - 当てはまるもの全てをご確認ください。
+    - 当てはまるもの全てをチェックしてください。
 
 # Q4
 
